@@ -9,14 +9,12 @@ import psutil
 import time
 import json
 import threading
-from datetime import datetime, timedelta
 from flask import Flask, request, jsonify
 from collections import defaultdict, deque
 import redis
 import logging
 from dataclasses import dataclass, asdict
-from typing import Dict, List, Optional
-import prometheus_client
+from typing import Optional
 from prometheus_client import Counter, Histogram, Gauge, generate_latest
 
 app = Flask(__name__)

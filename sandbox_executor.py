@@ -4,15 +4,10 @@ Sandboxed Code Execution Service with Resource Limits
 """
 
 import docker
-import json
 import time
-import threading
 from flask import Flask, request, jsonify
-from datetime import datetime, timedelta
-import subprocess
 import os
 import tempfile
-import shutil
 
 app = Flask(__name__)
 client = docker.from_env()
@@ -68,7 +63,7 @@ CMD ["go", "run", "main.go"]
             )
             os.unlink(dockerfile_path)
             return True
-        except Exception as e:
+        except Exception:
             os.unlink(dockerfile_path)
             return False
     

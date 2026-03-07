@@ -5,12 +5,8 @@ Firecracker MicroVM Manager for Ultra-Secure Code Execution
 
 import json
 import subprocess
-import tempfile
 import os
 import time
-import threading
-from pathlib import Path
-import requests
 
 class FirecrackerManager:
     def __init__(self):

@@ -4,10 +4,8 @@ Project Preview Generation System
 Captures screenshots of running projects for preview thumbnails
 """
 
-import os
 import time
 import json
-import requests
 from pathlib import Path
 from selenium import webdriver
 from selenium.webdriver.chrome.options import Options
@@ -15,7 +13,6 @@ from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 from PIL import Image
-import io
 
 def setup_chrome_driver():
     """Setup Chrome driver for taking screenshots"""

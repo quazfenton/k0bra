@@ -7,14 +7,12 @@ Supports Modal, AWS Lambda, and other serverless platforms
 import json
 import requests
 import time
-import base64
 import boto3
 import zipfile
 import tempfile
 import os
 from flask import Flask, request, jsonify
 from concurrent.futures import ThreadPoolExecutor
-import asyncio
 
 app = Flask(__name__)
 

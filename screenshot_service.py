@@ -7,13 +7,10 @@ Captures screenshots of running web applications in containers
 import docker
 import time
 import os
-import json
 import base64
 from selenium import webdriver
 from selenium.webdriver.chrome.options import Options
-from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import WebDriverWait
-from selenium.webdriver.support import expected_conditions as EC
 from PIL import Image, ImageDraw, ImageFont
 from flask import Flask, request, jsonify, send_file
 import tempfile
@@ -69,7 +66,7 @@ class ScreenshotCapture:
             
             return screenshot_path
             
-        except Exception as e:
+        except Exception:
             return None
         finally:
             if driver:
@@ -207,7 +204,7 @@ class ScreenshotCapture:
             try:
                 screenshot_path = future.result(timeout=60)
                 results[url] = screenshot_path
-            except Exception as e:
+            except Exception:
                 results[url] = None
         
         return results

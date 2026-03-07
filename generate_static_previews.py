@@ -5,7 +5,6 @@ Creates preview screenshots for static projects by temporarily serving them
 """
 
 import os
-import subprocess
 import time
 import json
 from pathlib import Path

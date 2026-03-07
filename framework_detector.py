@@ -3,12 +3,9 @@
 Comprehensive Framework Detection and Support System
 """
 
-import os
-import json
 from pathlib import Path
 import re
-import subprocess
-from typing import Dict, List, Tuple, Optional
+from typing import Dict, Optional
 
 class FrameworkDetector:
     def __init__(self):

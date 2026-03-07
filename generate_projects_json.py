@@ -2,11 +2,7 @@ import os
 import json
 import re
 from pathlib import Path
-import time
 import requests
-import subprocess
-import shutil
-from datetime import datetime
 
 # Import our framework detection module
 try:
